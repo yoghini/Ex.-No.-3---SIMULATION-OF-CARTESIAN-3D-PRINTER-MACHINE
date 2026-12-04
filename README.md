@@ -59,9 +59,18 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
+<img width="1003" height="908" alt="image" src="https://github.com/user-attachments/assets/d8c5e253-63e2-4d4d-be3a-2f2963cb6434" />
 
-### Name: 
-### Register Number:
+<img width="812" height="853" alt="image" src="https://github.com/user-attachments/assets/13559401-cc74-41de-a78e-a0219247a0b3" />
+
+<img width="787" height="807" alt="image" src="https://github.com/user-attachments/assets/770d87ca-8e23-431d-af50-93ca06dd1b3f" />
+
+<img width="780" height="847" alt="image" src="https://github.com/user-attachments/assets/00358b17-e33c-4621-b640-6cc372a5de15" />
+
+<img width="1125" height="810" alt="image" src="https://github.com/user-attachments/assets/7c606500-8986-46b4-aa7e-1b80987bff99" />
+
+### Name: Yoghini N
+### Register Number: 26018606
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
